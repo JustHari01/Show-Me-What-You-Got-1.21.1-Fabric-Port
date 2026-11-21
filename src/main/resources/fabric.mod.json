@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "id": "smwyg",
+  "version": "${version}",
+
+  "name": "Show Me What You Got (UNOFFICIAL 1.21.1 Fabric Port)",
+  "description": "An unofficial Fabric compatibility port for Minecraft 1.21.1 that lets players share held items in chat.",
+  "authors": [
+    "Apace (upstream)",
+    "JustHari01 (port)"
+  ],
+  "contact": {
+    "homepage": "https://www.curseforge.com/minecraft/mc-mods/show-me-what-you-got",
+    "sources": "https://github.com/JustHari01/Show-Me-What-You-Got-1.21.1-Fabric-Port",
+    "issues": "https://github.com/JustHari01/Show-Me-What-You-Got-1.21.1-Fabric-Port/issues"
+  },
+
+  "license": "MIT",
+  "icon": "assets/smwyg/icon.png",
+
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "io.github.apace100.smwyg.ShowMeWhatYouGot"
+    ],
+    "client": [
+      "io.github.apace100.smwyg.ShowMeWhatYouGotClient"
+    ]
+  },
+  "mixins": [
+    "smwyg.mixins.json"
+  ],
+
+  "depends": {
+    "fabricloader": ">=0.16.14",
+    "fabric-api": ">=0.116.18+1.21.1",
+    "minecraft": "1.21.1",
+    "java": ">=21"
+  }
+}
