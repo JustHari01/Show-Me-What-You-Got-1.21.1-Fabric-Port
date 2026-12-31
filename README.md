@@ -25,4 +25,3 @@ Port source and issue reports: https://github.com/JustHari01/Show-Me-What-You-Go
 
 Build verification: Gradle compilation and remapping succeed for Minecraft 1.21.1. An isolated in-game session has not yet been run, so confirm Ctrl+T item sharing and tooltip rendering in a client and multiplayer session before treating the port as runtime-tested.
 
-AI assistance was used for the Minecraft 1.21.1 compatibility work, this project's new icon, and release preparation.
